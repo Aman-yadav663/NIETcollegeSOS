@@ -1,0 +1,6 @@
+{
+  "name": "Campus Emergency — NIET Greater Noida",
+  "description": "Smart Campus Safety, Security & Emergency Response Platform for NIET Greater Noida.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
